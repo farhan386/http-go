@@ -1,0 +1,10 @@
+[
+  {
+    "port": "8081",
+    "directory": "C:/Projects/warehousys mobile/warehousys-cf-admin"
+  },
+  {
+    "port": "8082",
+    "directory": "C:/Projects/warehousys mobile/warehousys-cf-staff"
+  }
+]
